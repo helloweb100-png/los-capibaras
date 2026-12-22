@@ -51,7 +51,7 @@ const WHATSAPP_NUMBER = "525644856452";
         var v = i / 2, a = (-120 + i * 15) * Math.PI / 180, major = i % 2 === 0;
         var r1 = major ? 76 : 82, r2 = 90;
         var x1 = 110 + r1 * Math.sin(a), y1 = 110 - r1 * Math.cos(a), x2 = 110 + r2 * Math.sin(a), y2 = 110 - r2 * Math.cos(a);
-        h += '<line x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"' + (v >= 6.5 ? ' stroke="#E5322D"' : '') + '/>';
+        h += '<line x1="' + x1.toFixed(1) + '" y1="' + y1.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '"' + (v >= 6.5 ? ' stroke="#A3243B"' : '') + '/>';
       }
       ticks.innerHTML = h;
     }
@@ -273,7 +273,7 @@ const WHATSAPP_NUMBER = "525644856452";
     else if (!should) this.running = false;
   };
   function sparkColor(k) { // k: 1 → 0
-    if (k > .75) return '255,241,184'; if (k > .45) return '233,196,106'; if (k > .2) return '217,121,46'; return '229,50,45';
+    if (k > .75) return '255,241,184'; if (k > .45) return '233,196,106'; if (k > .2) return '217,121,46'; return '188,54,80';
   }
   Sparks.prototype.loop = function (now) {
     if (!this.running) return;
